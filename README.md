@@ -237,31 +237,26 @@ A focused personal writing studio and narrative intelligence workspace built for
 
 <div align="center">
 
-### 🤖 AI, Multi-Agent Systems & Spatial
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Model Context Protocol](https://img.shields.io/badge/MCP-Protocol-4B32C3?style=for-the-badge&logo=anthropic&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow Lite](https://img.shields.io/badge/TFLite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+<h3 align="center">🤖 AI, Multi-Agent Systems & Spatial</h3>
 
-### 💻 Frontend & Offline-First Web
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![PWA](https://img.shields.io/badge/PWA-Offline_First-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-ai-dark.svg">
+  <img src="assets/tech-ai-light.svg" width="900" alt="Scrolling ticker of AI, multi-agent and spatial tools: Python, Gemini, LangGraph, MCP, PyTorch and TFLite" />
+</picture>
 
-### ⚙️ Backend, Systems & Cloud
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![AWS SAM](https://img.shields.io/badge/AWS_SAM-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+<h3 align="center">💻 Frontend & Offline-First Web</h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-frontend-dark.svg">
+  <img src="assets/tech-frontend-light.svg" width="900" alt="Scrolling ticker of frontend and offline-first web tools: TypeScript, JavaScript, React, Vite, Tailwind and PWA" />
+</picture>
+
+<h3 align="center">⚙️ Backend, Systems & Cloud</h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-backend-dark.svg">
+  <img src="assets/tech-backend-light.svg" width="900" alt="Scrolling ticker of backend, systems and cloud tools: Node.js, FastAPI, Express, AWS, Firebase, Docker, C++ and C" />
+</picture>
 
 </div>
 
