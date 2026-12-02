@@ -83,6 +83,43 @@ I build full-stack web applications, autonomous AI agents, and edge-first softwa
 
 ---
 
+## 🔴 Live & Deployed
+
+<p align="center">
+  <sub>Not screenshots from a deck — these links open the real thing.</sub>
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://agrishield365.web.app">
+        <img src="assets/demos/agrishield365.jpg" width="270" alt="AgriShield 365 language selection screen" />
+      </a>
+      <br/><br/>
+      <b>AgriShield 365</b><br/>
+      <sub>Crop health, irrigation &amp; risk advisories</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://ticket-to-ride-2rav.onrender.com/">
+        <img src="assets/demos/ticket-to-ride.jpg" width="270" alt="Ticket To Ride reservation page" />
+      </a>
+      <br/><br/>
+      <b>Ticket To Ride</b><br/>
+      <sub>Indian Railways booking &amp; seat-map simulation</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://lightnovelbuddyf.onrender.com/">
+        <img src="assets/demos/lightnovelbuddy.jpg" width="270" alt="Light Novel Buddy sign-in screen" />
+      </a>
+      <br/><br/>
+      <b>Light Novel Buddy</b><br/>
+      <sub>AI writing studio for light novel authors</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 🚀 Featured Projects
 
 ### 🌾 Agritech & Real-World Resilience
