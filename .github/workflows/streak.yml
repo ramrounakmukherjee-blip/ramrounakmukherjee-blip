@@ -19,11 +19,17 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Generate streak stats card
+      - name: Generate dark streak card
         uses: DenverCoder1/github-readme-streak-stats@95114806cd88ce35f5c195bf937c263b14511e8a
         with:
           options: "user=ramrounakmukherjee-blip&theme=dark&hide_border=false&timezone=Asia/Kolkata"
-          path: streak/streak-stats.svg
+          path: streak/streak-stats-dark.svg
+
+      - name: Generate light streak card
+        uses: DenverCoder1/github-readme-streak-stats@95114806cd88ce35f5c195bf937c263b14511e8a
+        with:
+          options: "user=ramrounakmukherjee-blip&theme=default&hide_border=false&timezone=Asia/Kolkata"
+          path: streak/streak-stats-light.svg
 
       - name: Commit the streak card if it changed
         shell: bash

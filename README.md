@@ -244,7 +244,10 @@ A focused personal writing studio and narrative intelligence workspace built for
 <div align="center">
 
 <a href="https://github.com/ramrounakmukherjee-blip">
-  <img src="streak/streak-stats.svg" alt="Ram Rounak Mukherjee's Streak Stats" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="streak/streak-stats-dark.svg">
+    <img src="streak/streak-stats-light.svg" alt="Ram Rounak Mukherjee's Streak Stats" />
+  </picture>
 </a>
 <br/><br/>
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
