@@ -1,0 +1,57 @@
+<svg width="880" height="128" viewBox="0 0 880 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleId descId">
+  <title id="titleId">Right now — Ram Rounak Mukherjee</title>
+  <desc id="descId">21:04 IST on Wed 2 Dec. Current streak 1 day, personal best 19 days. Focus: AgriShield365, pushed 21h ago. Latest commit: Add AGENTS.md and agrishield365 project</desc>
+  <style>
+    .label { font: 600 10px 'Segoe UI', Ubuntu, Sans-Serif; letter-spacing: 1.7px; fill: #8b949e; }
+    .value { font: 700 26px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c9d1d9; }
+    .value-sm { font: 700 20px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c9d1d9; }
+    .sub { font: 400 11.5px 'Segoe UI', Ubuntu, Sans-Serif; fill: #8b949e; }
+    .commit { font: 500 12.5px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c9d1d9; }
+    .divider { stroke: rgba(255, 255, 255, 0.10); stroke-width: 1; }
+    .live { fill: #3fb950; }
+    .dot { animation: pulse 2s ease-in-out infinite; transform-origin: 34px 33px; }
+    .ring { animation: ripple 2.4s ease-out infinite; transform-origin: 34px 33px; fill: none; stroke: #3fb950; }
+    .shine { animation: shimmer 7s linear infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes ripple { 0% { r: 5; opacity: 0.5; } 100% { r: 15; opacity: 0; } }
+    @keyframes shimmer { 0% { transform: translateX(-140px); } 100% { transform: translateX(880px); } }
+    @media (prefers-reduced-motion: reduce) { .dot, .ring, .shine { animation: none; } }
+  </style>
+
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="140" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a98ff7" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#a98ff7"/>
+      <stop offset="1" stop-color="#a98ff7" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="878" height="126" rx="11"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="879" height="127" rx="12" stroke="rgba(255, 255, 255, 0.10)"/>
+  <g clip-path="url(#card-clip)">
+    <rect class="shine" x="0" y="0" width="140" height="2" fill="url(#accent)"/>
+  </g>
+
+  <circle class="ring" cx="34" cy="33" r="5"/>
+  <circle class="dot live" cx="34" cy="33" r="4.5"/>
+  <text class="label" x="48" y="37">RIGHT NOW</text>
+  <text class="value" x="28" y="79">21:04<tspan class="sub" dx="6">IST</tspan></text>
+  <text class="sub" x="28" y="99">Wed, 2 Dec 2026</text>
+
+  <line class="divider" x1="232" y1="24" x2="232" y2="104"/>
+  <text class="label" x="260" y="37">CURRENT STREAK</text>
+  <text class="value" x="260" y="79">1 day</text>
+  <text class="sub" x="260" y="99">personal best 19 days</text>
+
+  <line class="divider" x1="452" y1="24" x2="452" y2="104"/>
+  <text class="label" x="480" y="37">FOCUS</text>
+  <text class="value-sm" x="480" y="76">AgriShield365</text>
+  <text class="sub" x="480" y="96">pushed 21h ago</text>
+
+  <line class="divider" x1="660" y1="24" x2="660" y2="104"/>
+  <text class="label" x="688" y="37">LATEST COMMIT</text>
+  <text class="commit" x="688" y="64">Add AGENTS.md and</text>
+        <text class="commit" x="688" y="83">agrishield365 project</text>
+</svg>

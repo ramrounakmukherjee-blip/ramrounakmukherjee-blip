@@ -9,6 +9,7 @@ on:
     paths:
       - .github/workflows/cards.yml
       - scripts/generate_cards.js
+      - scripts/lib/github.js
 
 permissions:
   contents: write

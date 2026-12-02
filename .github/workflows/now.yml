@@ -1,0 +1,45 @@
+name: Right Now
+
+on:
+  schedule:
+    # Four times a day, ten minutes past the hour, so it never collides with the other jobs
+    - cron: "10 */6 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/now.yml
+      - scripts/generate_now.js
+      - scripts/lib/github.js
+
+permissions:
+  contents: write
+
+concurrency: now
+
+jobs:
+  now:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Generate the right-now card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/generate_now.js
+      - name: Commit the card if it changed
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cards/now-dark.svg cards/now-light.svg
+          if git diff --cached --quiet; then
+            echo "The card is unchanged; nothing to commit."
+            exit 0
+          fi
+          git commit -m "cards: update right-now status"
+          git pull --rebase origin main
+          git push origin HEAD
