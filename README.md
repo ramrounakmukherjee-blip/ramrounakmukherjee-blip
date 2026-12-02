@@ -293,6 +293,18 @@ A focused personal writing studio and narrative intelligence workspace built for
 
 ---
 
+## 🌧️ The Monsoon
+
+<p align="center">
+  <sub>Every drop is a contribution. Every clump of rice is a week of work.</sub>
+</p>
+
+<div align="center">
+  <img src="assets/monsoon.svg" width="900" alt="Animated monsoon: raindrops fall over a paddy field, and rice clumps grow taller in the weeks with the most contributions" />
+</div>
+
+---
+
 ## 📫 Let's Connect
 
 <div align="center">

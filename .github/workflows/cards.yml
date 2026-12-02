@@ -9,6 +9,7 @@ on:
     paths:
       - .github/workflows/cards.yml
       - scripts/generate_cards.js
+      - scripts/generate_monsoon.js
       - scripts/lib/github.js
 
 permissions:
@@ -31,16 +32,20 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           node scripts/generate_cards.js
+      - name: Generate the monsoon artwork
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/generate_monsoon.js
       - name: Commit the cards if they changed
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add cards
+          git add cards assets/monsoon.svg
           if git diff --cached --quiet; then
             echo "The cards are unchanged; nothing to commit."
             exit 0
           fi
-          git commit -m "cards: update stats and languages cards"
+          git commit -m "cards: update stats, languages and monsoon"
           git pull --rebase origin main
           git push origin HEAD
