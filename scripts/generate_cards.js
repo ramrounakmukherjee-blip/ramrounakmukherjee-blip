@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { BASELINE, THEMES, escapeXml, fetchGitHubData } from './lib/github.js';
+import { BASELINE, THEMES, escapeXml, fetchGitHubData, istParts } from './lib/github.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -12,10 +12,15 @@ if (!fs.existsSync(CARDS_DIR)) {
   fs.mkdirSync(CARDS_DIR, { recursive: true });
 }
 
-// The two-column language layout renders at most 6 rows inside the 145px-tall card.
+// The two-column language layout renders at most 6 rows inside the 160px-tall card.
 const MAX_LANGUAGES = 6;
 
-function generateStatsCard(stats, themeName) {
+// Small, quiet freshness stamp so a failed nightly run is never invisible.
+function syncedFooter(y, t, syncedAt) {
+  return `<text class="synced" x="375" y="${y}" text-anchor="end">Synced ${escapeXml(istParts(syncedAt).stamp)}</text>`;
+}
+
+function generateStatsCard(stats, themeName, syncedAt = new Date()) {
   const t = THEMES[themeName];
   const title = "Ram Rounak Mukherjee's GitHub Stats";
   
@@ -38,6 +43,7 @@ function generateStatsCard(stats, themeName) {
       >
         <title id="titleId">${title}</title>
         <desc id="descId">Total Stars Earned: ${starsDisplay}, Total Contributions: ${commitsDisplay}, Total PRs: ${prsDisplay}, Total Issues: ${issuesDisplay}, Contributed to: ${contribsDisplay}</desc>
+        ${syncedFooter(188, t, syncedAt)}
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -59,6 +65,11 @@ function generateStatsCard(stats, themeName) {
       animation: fadeInAnimation 0.3s ease-in-out forwards;
     }
     .bold { font-weight: 700 }
+    .synced {
+      font: 400 9px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif;
+      fill: ${t.mutedColor};
+      letter-spacing: 0.2px;
+    }
     .icon {
       fill: ${t.iconColor};
       display: block;
@@ -159,7 +170,7 @@ function generateStatsCard(stats, themeName) {
       <path fill-rule="evenodd" d="M1.643 3.143L.427 1.927A.25.25 0 000 2.104V5.75c0 .138.112.25.25.25h3.646a.25.25 0 00.177-.427L2.715 4.215a6.5 6.5 0 11-1.18 4.458.75.75 0 10-1.493.154 8.001 8.001 0 101.6-5.684zM7.75 4a.75.75 0 01.75.75v2.992l2.028.812a.75.75 0 01-.557 1.392l-2.5-1A.75.75 0 017 8.25v-3.5A.75.75 0 017.75 4z"/>
     </svg>
   
-      <text class="stat bold" x="25" y="12.5">Total Contributions (last year):</text>
+      <text class="stat bold" x="25" y="12.5">Contributions (last year):</text>
       <text
         class="stat bold"
         x="224.01"
@@ -204,7 +215,7 @@ function generateStatsCard(stats, themeName) {
       <path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/>
     </svg>
   
-      <text class="stat bold" x="25" y="12.5">Contributed to (last year):</text>
+      <text class="stat bold" x="25" y="12.5">Contributed to:</text>
       <text
         class="stat bold"
         x="224.01"
@@ -220,7 +231,7 @@ function generateStatsCard(stats, themeName) {
   `;
 }
 
-function generateLanguagesCard(languages, themeName) {
+function generateLanguagesCard(languages, themeName, syncedAt = new Date()) {
   const t = THEMES[themeName];
   const title = 'Languages by byte size';
 
@@ -264,8 +275,8 @@ function generateLanguagesCard(languages, themeName) {
   return `
       <svg
         width="400"
-        height="145"
-        viewBox="0 0 400 145"
+        height="160"
+        viewBox="0 0 400 160"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
@@ -273,6 +284,7 @@ function generateLanguagesCard(languages, themeName) {
       >
         <title id="titleId">${title}</title>
         <desc id="descId">Languages: ${languages.map(l => `${escapeXml(l.name)} ${l.percent}%`).join(', ')}</desc>
+        ${syncedFooter(152, t, syncedAt)}
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -290,6 +302,11 @@ function generateLanguagesCard(languages, themeName) {
       .stat { font-size:12px; }
     }
     .bold { font-weight: 700 }
+    .synced {
+      font: 400 9px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif;
+      fill: ${t.mutedColor};
+      letter-spacing: 0.2px;
+    }
     .lang-name {
       font: 400 11px "Segoe UI", Ubuntu, Sans-Serif;
       fill: ${t.textColor};
@@ -370,6 +387,7 @@ function generateLanguagesCard(languages, themeName) {
 async function main() {
   console.log('Fetching GitHub data...');
   const remoteStats = await fetchGitHubData();
+  const syncedAt = new Date();
   const stats = remoteStats || {
     name: 'Ram Rounak Mukherjee',
     ...BASELINE,
@@ -389,10 +407,10 @@ async function main() {
   console.log('Generating cards with stats:', stats);
   console.log('Languages:', languages);
 
-  const statsDark = generateStatsCard(stats, 'dark');
-  const statsLight = generateStatsCard(stats, 'light');
-  const langsDark = generateLanguagesCard(languages, 'dark');
-  const langsLight = generateLanguagesCard(languages, 'light');
+  const statsDark = generateStatsCard(stats, 'dark', syncedAt);
+  const statsLight = generateStatsCard(stats, 'light', syncedAt);
+  const langsDark = generateLanguagesCard(languages, 'dark', syncedAt);
+  const langsLight = generateLanguagesCard(languages, 'light', syncedAt);
 
   fs.writeFileSync(path.join(CARDS_DIR, 'stats-dark.svg'), statsDark.trim() + '\n', 'utf8');
   fs.writeFileSync(path.join(CARDS_DIR, 'stats-light.svg'), statsLight.trim() + '\n', 'utf8');

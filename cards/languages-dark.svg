@@ -1,14 +1,15 @@
 <svg
         width="400"
-        height="145"
-        viewBox="0 0 400 145"
+        height="160"
+        viewBox="0 0 400 160"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
         aria-labelledby="descId"
       >
         <title id="titleId">Languages by byte size</title>
-        <desc id="descId">Languages: TypeScript 61.94%, JavaScript 15.39%, Python 13.56%, HTML 4.8%, CSS 3.54%, Jupyter Notebook 0.53%</desc>
+        <desc id="descId">Languages: TypeScript 50.27%, HTML 24.58%, Python 11.72%, JavaScript 11.24%, CSS 1.93%, Jupyter Notebook 0.07%</desc>
+        <text class="synced" x="375" y="152" text-anchor="end">Synced 2 Dec 2026, 21:20 IST</text>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -26,6 +27,11 @@
       .stat { font-size:12px; }
     }
     .bold { font-weight: 700 }
+    .synced {
+      font: 400 9px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif;
+      fill: #8b949e;
+      letter-spacing: 0.2px;
+    }
     .lang-name {
       font: 400 11px "Segoe UI", Ubuntu, Sans-Serif;
       fill: #c9d1d9;
@@ -90,52 +96,52 @@
           data-testid="lang-progress"
           x="0.0"
           y="0"
-          width="216.8"
+          width="175.9"
           height="8"
           fill="#3178c6"
         />
       <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="216.8"
+          x="175.9"
           y="0"
-          width="53.9"
-          height="8"
-          fill="#f1e05a"
-        />
-      <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="270.7"
-          y="0"
-          width="47.5"
-          height="8"
-          fill="#3572A5"
-        />
-      <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="318.1"
-          y="0"
-          width="16.8"
+          width="86.0"
           height="8"
           fill="#e34c26"
         />
       <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="334.9"
+          x="262.0"
           y="0"
-          width="12.4"
+          width="41.0"
+          height="8"
+          fill="#3572A5"
+        />
+      <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="303.0"
+          y="0"
+          width="39.3"
+          height="8"
+          fill="#f1e05a"
+        />
+      <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="342.3"
+          y="0"
+          width="6.8"
           height="8"
           fill="#663399"
         />
       <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="347.3"
+          x="349.1"
           y="0"
-          width="1.9"
+          width="0.2"
           height="8"
           fill="#DA5B0B"
         />
@@ -147,7 +153,7 @@
       <g class="stagger" style="animation-delay: 450ms">
         <circle cx="5" cy="6" r="5" fill="#3178c6" />
         <text data-testid="lang-name" x="15" y="10" class="lang-name">
-          TypeScript 61.94%
+          TypeScript 50.27%
         </text>
       </g>
     </g>
@@ -155,7 +161,7 @@
       <g class="stagger" style="animation-delay: 600ms">
         <circle cx="5" cy="6" r="5" fill="#3572A5" />
         <text data-testid="lang-name" x="15" y="10" class="lang-name">
-          Python 13.56%
+          Python 11.72%
         </text>
       </g>
     </g>
@@ -163,7 +169,7 @@
       <g class="stagger" style="animation-delay: 750ms">
         <circle cx="5" cy="6" r="5" fill="#663399" />
         <text data-testid="lang-name" x="15" y="10" class="lang-name">
-          CSS 3.54%
+          CSS 1.93%
         </text>
       </g>
     </g>
@@ -172,17 +178,17 @@
           
     <g transform="translate(0, 0)">
       <g class="stagger" style="animation-delay: 450ms">
-        <circle cx="5" cy="6" r="5" fill="#f1e05a" />
+        <circle cx="5" cy="6" r="5" fill="#e34c26" />
         <text data-testid="lang-name" x="15" y="10" class="lang-name">
-          JavaScript 15.39%
+          HTML 24.58%
         </text>
       </g>
     </g>
     <g transform="translate(0, 25)">
       <g class="stagger" style="animation-delay: 600ms">
-        <circle cx="5" cy="6" r="5" fill="#e34c26" />
+        <circle cx="5" cy="6" r="5" fill="#f1e05a" />
         <text data-testid="lang-name" x="15" y="10" class="lang-name">
-          HTML 4.80%
+          JavaScript 11.24%
         </text>
       </g>
     </g>
@@ -190,7 +196,7 @@
       <g class="stagger" style="animation-delay: 750ms">
         <circle cx="5" cy="6" r="5" fill="#DA5B0B" />
         <text data-testid="lang-name" x="15" y="10" class="lang-name">
-          Jupyter Notebook 0.53%
+          Jupyter Notebook 0.07%
         </text>
       </g>
     </g>
