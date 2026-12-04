@@ -1,6 +1,6 @@
 <svg width="880" height="128" viewBox="0 0 880 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleId descId">
   <title id="titleId">Right now — Ram Rounak Mukherjee</title>
-  <desc id="descId">00:59 IST on Fri 4 Dec. Current streak 3 days, personal best 19 days. Focus: clv-manager-data…, pushed 18d ago. Latest commit: Revise continent LTV data in README</desc>
+  <desc id="descId">18:55 IST on Fri 4 Dec. Current streak 4 days, personal best 19 days. Focus: clv-manager-data…, pushed 19d ago. Latest commit: Revise continent LTV data in README</desc>
   <style>
     .label { font: 600 10px 'Segoe UI', Ubuntu, Sans-Serif; letter-spacing: 1.7px; fill: #656d76; }
     .value { font: 700 26px 'Segoe UI', Ubuntu, Sans-Serif; fill: #1f2328; }
@@ -37,18 +37,18 @@
   <circle class="ring" cx="34" cy="33" r="5"/>
   <circle class="dot live" cx="34" cy="33" r="4.5"/>
   <text class="label" x="48" y="37">RIGHT NOW</text>
-  <text class="value" x="28" y="79">00:59<tspan class="sub" dx="6">IST</tspan></text>
+  <text class="value" x="28" y="79">18:55<tspan class="sub" dx="6">IST</tspan></text>
   <text class="sub" x="28" y="99">Fri, 4 Dec 2026</text>
 
   <line class="divider" x1="232" y1="24" x2="232" y2="104"/>
   <text class="label" x="260" y="37">CURRENT STREAK</text>
-  <text class="value" x="260" y="79">3 days</text>
+  <text class="value" x="260" y="79">4 days</text>
   <text class="sub" x="260" y="99">personal best 19 days</text>
 
   <line class="divider" x1="452" y1="24" x2="452" y2="104"/>
   <text class="label" x="480" y="37">FOCUS</text>
   <text class="value-sm" x="480" y="76">clv-manager-data…</text>
-  <text class="sub" x="480" y="96">pushed 18d ago</text>
+  <text class="sub" x="480" y="96">pushed 19d ago</text>
 
   <line class="divider" x1="660" y1="24" x2="660" y2="104"/>
   <text class="label" x="688" y="37">LATEST COMMIT</text>
