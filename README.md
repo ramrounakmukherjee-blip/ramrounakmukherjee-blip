@@ -183,10 +183,12 @@ A comprehensive, interactive booking platform capturing the mechanics and operat
   <tr>
     <td align="center" width="27%" valign="middle">
       <b>⚖️ <a href="https://github.com/ramrounakmukherjee-blip/Kisan-Nyay">Kisan Nyay</a></b><br/>
-      <sub>Tamper-evident crop-loss audits for farmers: geotagged evidence, SHA-256 fingerprints and a serverless claims dashboard.</sub>
+      <sub>Tamper-evident crop-loss audits for farmers: geotagged evidence, SHA-256 fingerprints and a serverless claims dashboard.</sub><br/>
+      <sub><code>JavaScript · Python · AWS SAM · Serverless</code></sub>
       <br/><br/>
       <b>🧠 <a href="https://github.com/ramrounakmukherjee-blip/Decide-for-me">Decide For Me</a></b><br/>
-      <sub>An AI decision engine that weighs your priorities, models downside risk and projects regret into one clear verdict.</sub>
+      <sub>An AI decision engine that weighs your priorities, models downside risk and projects regret into one clear verdict.</sub><br/>
+      <sub><code>TypeScript · React · Firebase · AI Logic</code></sub>
     </td>
     <td align="center" width="46%" valign="middle">
       <h3>🐟 My Git Koi 🐟</h3>
@@ -203,10 +205,12 @@ A comprehensive, interactive booking platform capturing the mechanics and operat
     </td>
     <td align="center" width="27%" valign="middle">
       <b>💬 <a href="https://github.com/ramrounakmukherjee-blip/OPEN-FEELING">Open Feeling</a></b><br/>
-      <sub>A welcoming space to share emotions, keep a private journal and connect with people who understand.</sub>
+      <sub>A welcoming space to share emotions, keep a private journal and connect with people who understand.</sub><br/>
+      <sub><code>TypeScript · React · Vite · Firebase</code></sub>
       <br/><br/>
       <b>✍️ <a href="https://github.com/ramrounakmukherjee-blip/LightNovelBuddy">Light Novel Buddy</a></b><br/>
-      <sub>An AI writing studio for light novel authors with a lore engine and context-aware help that never overrides the author.</sub>
+      <sub>An AI writing studio for light novel authors with a lore engine and context-aware help that never overrides the author.</sub><br/>
+      <sub><code>JavaScript · Python · HTML · CSS</code></sub>
     </td>
   </tr>
 </table>
