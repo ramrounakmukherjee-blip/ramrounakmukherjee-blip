@@ -153,6 +153,7 @@ A rugged IoT hardware twin designed for field-edge surveillance without requirin
 - ☀️ **Self-Powered IoT Unit**: Integrates solar harvesting with environmental sensor probes (soil moisture, temperature, DHT) and high-resolution camera feeds.
 - 🧠 **On-Device Assistant ("Lilly")**: Containerized local AI agent with scoped memory utilizing the **Model Context Protocol (MCP)** to orchestrate camera vision, FAO-56 sensor thresholds, and voice diagnostics.
 - 📢 **Zero-Dependency Alerts**: Real-time localized voice readouts, onboard status indicators, and SMS alerts paired with opportunistic cloud sync.
+- 🔋 **On-Device Inference**: Quantized TensorFlow Lite vision models run directly on the edge unit, so field diagnoses still work with zero bars of connectivity.
 
 `Edge AI` · `TensorFlow Lite` · `Model Context Protocol (MCP)` · `Python` · `IoT & Sensors`
 
