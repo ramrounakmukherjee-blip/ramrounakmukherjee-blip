@@ -16,13 +16,6 @@
 [![GitHub followers](https://img.shields.io/github/followers/ramrounakmukherjee-blip?style=for-the-badge&logo=github&label=Followers)](https://github.com/ramrounakmukherjee-blip)
 </div>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="cards/now-dark.svg">
-    <img src="cards/now-light.svg" width="880" alt="Right now: local time in Kolkata, current GitHub streak, focus repository and latest commit" />
-  </picture>
-</div>
-
 ---
 
 <div align="center">
