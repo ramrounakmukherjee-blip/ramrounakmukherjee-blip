@@ -177,25 +177,28 @@ A comprehensive, interactive booking platform capturing the mechanics and operat
 
 ---
 
-## 🎏 My GitHub Koi
+## 🎏 More Projects
 
 <table align="center" border="0">
   <tr>
-    <td align="center" width="30%" valign="middle">
+    <td align="center" width="27%" valign="middle">
       <b>⚖️ <a href="https://github.com/ramrounakmukherjee-blip/Kisan-Nyay">Kisan Nyay</a></b><br/>
       <sub>Tamper-evident crop-loss audits for farmers: geotagged evidence, SHA-256 fingerprints and a serverless claims dashboard.</sub>
       <br/><br/>
       <b>🧠 <a href="https://github.com/ramrounakmukherjee-blip/Decide-for-me">Decide For Me</a></b><br/>
       <sub>An AI decision engine that weighs your priorities, models downside risk and projects regret into one clear verdict.</sub>
     </td>
-    <td align="center" width="40%" valign="middle">
+    <td align="center" width="46%" valign="middle">
+      <h3>🎏 My Git Koi 🎏</h3>
+      <sub>Languages color it, contributions grow it, streaks mark it.</sub>
+      <br/><br/>
       <a href="https://github.com/yalongwastaken/git-koi">
-        <img src="koi/koi.gif" width="300" alt="My koi, redrawn every night from the day's GitHub activity" />
+        <img src="koi/koi.gif" width="280" alt="My Git Koi, redrawn every night from the day's GitHub activity" />
       </a>
       <br/>
-      <sub>Languages color it, contributions grow it, streaks mark it.</sub>
+      <img src="butterfly/languages.svg" width="360" alt="Languages by repo count" />
     </td>
-    <td align="center" width="30%" valign="middle">
+    <td align="center" width="27%" valign="middle">
       <b>💬 <a href="https://github.com/ramrounakmukherjee-blip/OPEN-FEELING">Open Feeling</a></b><br/>
       <sub>A welcoming space to share emotions, keep a private journal and connect with people who understand.</sub>
       <br/><br/>
