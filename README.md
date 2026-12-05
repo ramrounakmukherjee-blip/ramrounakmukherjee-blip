@@ -177,6 +177,20 @@ A comprehensive, interactive booking platform capturing the mechanics and operat
 
 ---
 
+## 🎏 The Koi
+
+<p align="center">
+  <sub>Languages color it, contributions grow it, streaks mark it.</sub>
+</p>
+
+<div align="center">
+  <a href="https://github.com/yalongwastaken/git-koi">
+    <img src="koi/koi.gif" width="320" alt="My koi, redrawn every night from the day's GitHub activity" />
+  </a>
+</div>
+
+---
+
 ## 🚧 On-going Projects
 
 > **Still under production** — not ready to be featured, but moving.
@@ -191,20 +205,6 @@ An interactive query platform translating natural-language questions into multi-
 - 🤖 **Agentic Graph**: Implements LangGraph workflows with schema-validated tool-calling and traceable analytical reasoning exports.
 
 `Python` · `LangGraph` · `FastAPI` · `PyTorch` · `GDAL` · `React`
-
----
-
-## 🎏 The Koi
-
-<p align="center">
-  <sub>Languages color it, contributions grow it, streaks mark it.</sub>
-</p>
-
-<div align="center">
-  <a href="https://github.com/yalongwastaken/git-koi">
-    <img src="koi/koi.gif" width="320" alt="My koi, redrawn every night from the day's GitHub activity" />
-  </a>
-</div>
 
 ---
 
