@@ -9,6 +9,7 @@ on:
     paths:
       - .github/workflows/cards.yml
       - scripts/generate_cards.js
+      - scripts/generate_lang_tiles.js
       - scripts/generate_marquee.js
       - scripts/generate_monsoon.js
       - scripts/lib/github.js
@@ -40,6 +41,10 @@ jobs:
         run: node scripts/generate_monsoon.js
       - name: Generate the tech marquee
         run: node scripts/generate_marquee.js
+      - name: Generate the pixel language tiles
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/generate_lang_tiles.js
       - name: Commit the cards if they changed
         shell: bash
         run: |

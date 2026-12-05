@@ -196,7 +196,10 @@ A comprehensive, interactive booking platform capturing the mechanics and operat
         <img src="koi/koi.gif" width="280" alt="My Git Koi, redrawn every night from the day's GitHub activity" />
       </a>
       <br/>
-      <img src="butterfly/languages.svg" width="360" alt="Languages by repo count" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="cards/lang-tiles-dark.svg" />
+        <img src="cards/lang-tiles-light.svg" width="360" alt="Languages as pixel tiles" />
+      </picture>
     </td>
     <td align="center" width="27%" valign="middle">
       <b>💬 <a href="https://github.com/ramrounakmukherjee-blip/OPEN-FEELING">Open Feeling</a></b><br/>
