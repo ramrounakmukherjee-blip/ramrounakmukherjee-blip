@@ -291,6 +291,19 @@ An interactive query platform translating natural-language questions into multi-
 
 ---
 
+## 🏢 Rootra
+
+> **My organisation, grown with mentors.**
+
+Rootra is my organisation, founded under the guidance of **Startup Ki Pathsala** and the **Techaarohan Bharat Foundation**.
+
+- 🤝 **Pre-incubation MOU**: Rootra has signed a Memorandum of Understanding with Startup Ki Pathsala's pre-incubation program.
+- 🧭 **Mentor-Led Direction**: Together we decide what to build next, and they help us take each idea from prototype to a fully functional product.
+- 🌾 **AgriShield 365**: My SIH-winning, farmer-first platform is Rootra's flagship project.
+- 🚧 **What's Next**: We're shaping the idea for our next project right now.
+
+---
+
 ## 🌧️ The Monsoon
 
 <p align="center">
