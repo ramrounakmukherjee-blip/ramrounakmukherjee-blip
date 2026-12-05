@@ -1,6 +1,6 @@
 <svg width="900" height="300" viewBox="0 0 900 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleId descId">
   <title id="titleId">Monsoon — a year of commits as rain over a paddy field</title>
-  <desc id="descId">2025-12-06 to 2026-12-05. 724 contributions on 49 active days. Each raindrop is a contribution; each rice clump grows with that week's activity.</desc>
+  <desc id="descId">2025-12-06 to 2026-12-05. 727 contributions on 49 active days. Each raindrop is a contribution; each rice clump grows with that week's activity.</desc>
   <style>
     .drop { animation-name: fall; animation-timing-function: linear; animation-iteration-count: infinite; }
     .ripple { transform-box: fill-box; transform-origin: center; animation: ripple 3.6s ease-out infinite; }
@@ -832,14 +832,14 @@
       <path d="M869.9 298 Q868.1 280.0 867.2 265.3" stroke="#46a87d" stroke-width="1.25" fill="none" opacity="0.69"/>
       <path d="M872.7 298 Q872.5 281.2 872.4 267.4" stroke="#5cc08f" stroke-width="1.25" fill="none" opacity="0.86"/>
       <path d="M876.5 298 Q878.4 281.3 879.4 267.6" stroke="#46a87d" stroke-width="1.25" fill="none" opacity="0.75"/>
-      <path d="M888.1 272 Q887.3 260.2 887.6 252.3" stroke="#2c6f5b" stroke-width="1" fill="none" opacity="0.6"/>
-      <path d="M891.5 272 Q890.7 259.3 891.0 250.9" stroke="#2c6f5b" stroke-width="1" fill="none" opacity="0.6"/>
-      <path d="M887.1 298 Q885.6 273.5 884.8 253.5" stroke="#46a87d" stroke-width="1.25" fill="none" opacity="0.70"/>
-      <path d="M890.0 298 Q890.0 270.8 890.0 248.5" stroke="#5cc08f" stroke-width="1.25" fill="none" opacity="0.69"/>
-      <path d="M892.6 298 Q894.0 269.0 894.7 245.2" stroke="#46a87d" stroke-width="1.25" fill="none" opacity="0.78"/>
-      <ellipse cx="888.5" cy="245.0" rx="1.2" ry="2.8" fill="#c9b45c" opacity="0.62"/>
-      <ellipse cx="890.6" cy="244.2" rx="1.2" ry="2.8" fill="#c9b45c" opacity="0.69"/>
-      <ellipse cx="892.5" cy="244.8" rx="1.2" ry="2.8" fill="#c9b45c" opacity="0.85"/>
+      <path d="M888.1 272 Q887.3 258.9 887.6 250.2" stroke="#2c6f5b" stroke-width="1" fill="none" opacity="0.6"/>
+      <path d="M891.5 272 Q890.7 258.0 891.0 248.7" stroke="#2c6f5b" stroke-width="1" fill="none" opacity="0.6"/>
+      <path d="M887.1 298 Q885.6 271.0 884.8 248.9" stroke="#46a87d" stroke-width="1.25" fill="none" opacity="0.70"/>
+      <path d="M890.0 298 Q890.0 267.9 890.0 243.3" stroke="#5cc08f" stroke-width="1.25" fill="none" opacity="0.69"/>
+      <path d="M892.6 298 Q894.0 265.9 894.7 239.6" stroke="#46a87d" stroke-width="1.25" fill="none" opacity="0.78"/>
+      <ellipse cx="888.5" cy="239.5" rx="1.2" ry="2.8" fill="#c9b45c" opacity="0.62"/>
+      <ellipse cx="890.6" cy="238.5" rx="1.2" ry="2.8" fill="#c9b45c" opacity="0.69"/>
+      <ellipse cx="892.5" cy="239.2" rx="1.2" ry="2.8" fill="#c9b45c" opacity="0.85"/>
   </g>
 
   <g>
@@ -857,7 +857,7 @@
   </g>
 
   <text class="tag" x="26" y="38">MONSOON</text>
-  <text class="meta" x="26" y="57">724 contributions across 365 days</text>
+  <text class="meta" x="26" y="57">727 contributions across 365 days</text>
   <text class="meta" x="26" y="74">49 active days / best streak 19 days</text>
   <text class="meta" x="26" y="91" opacity="0.65">2025-12-06 to 2026-12-05</text>
 </svg>
