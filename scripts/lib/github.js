@@ -68,6 +68,8 @@ const QUERY = `
           }
           repository {
             name
+            isPrivate
+            isFork
             primaryLanguage {
               name
               color
@@ -191,6 +193,32 @@ export async function fetchGitHubData() {
         .sort((a, b) => b.percent - a.percent);
     }
 
+    // Primary languages weighted by public commit contributions (matches git-koi / git-butterfly).
+    const commitWeights = {};
+    const commitColors = {};
+    for (const item of coll.commitContributionsByRepository || []) {
+      const repo = item.repository;
+      if (!repo || repo.isPrivate || repo.isFork || !repo.primaryLanguage) continue;
+      const { name, color } = repo.primaryLanguage;
+      const count = item.contributions?.totalCount || 0;
+      if (!name || count <= 0) continue;
+      commitWeights[name] = (commitWeights[name] || 0) + count;
+      if (!commitColors[name] && color) commitColors[name] = color;
+    }
+
+    const totalCommitWeight = Object.values(commitWeights).reduce((a, b) => a + b, 0);
+    let primaryLanguages = [];
+    if (totalCommitWeight > 0) {
+      primaryLanguages = Object.entries(commitWeights)
+        .map(([name, weight]) => ({
+          name,
+          percent: parseFloat(((weight / totalCommitWeight) * 100).toFixed(2)),
+          color: commitColors[name] || langColors[name] || '#888',
+          weight,
+        }))
+        .sort((a, b) => b.weight - a.weight);
+    }
+
     const days = (coll.contributionCalendar?.weeks || [])
       .flatMap(week => week.contributionDays || [])
       .map(d => ({ date: d.date, count: d.contributionCount }));
@@ -209,6 +237,7 @@ export async function fetchGitHubData() {
       totalIssues: totalIssues,
       contributedTo: contributedTo,
       languages: languages,
+      primaryLanguages: primaryLanguages,
       days: days,
       streaks: computeStreaks(days),
       focus: focus
