@@ -1,6 +1,6 @@
 <svg width="880" height="128" viewBox="0 0 880 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleId descId">
   <title id="titleId">Right now — Ram Rounak Mukherjee</title>
-  <desc id="descId">18:55 IST on Fri 4 Dec. Current streak 4 days, personal best 19 days. Focus: clv-manager-data…, pushed 19d ago. Latest commit: Revise continent LTV data in README</desc>
+  <desc id="descId">06:22 IST on Sat 5 Dec. Current streak 4 days, personal best 19 days. Focus: clv-manager-data…, pushed 19d ago. Latest commit: Revise continent LTV data in README</desc>
   <style>
     .label { font: 600 10px 'Segoe UI', Ubuntu, Sans-Serif; letter-spacing: 1.7px; fill: #656d76; }
     .value { font: 700 26px 'Segoe UI', Ubuntu, Sans-Serif; fill: #1f2328; }
@@ -37,8 +37,8 @@
   <circle class="ring" cx="34" cy="33" r="5"/>
   <circle class="dot live" cx="34" cy="33" r="4.5"/>
   <text class="label" x="48" y="37">RIGHT NOW</text>
-  <text class="value" x="28" y="79">18:55<tspan class="sub" dx="6">IST</tspan></text>
-  <text class="sub" x="28" y="99">Fri, 4 Dec 2026</text>
+  <text class="value" x="28" y="79">06:22<tspan class="sub" dx="6">IST</tspan></text>
+  <text class="sub" x="28" y="99">Sat, 5 Dec 2026</text>
 
   <line class="divider" x1="232" y1="24" x2="232" y2="104"/>
   <text class="label" x="260" y="37">CURRENT STREAK</text>
