@@ -149,18 +149,6 @@ A rugged IoT hardware twin designed for field-edge surveillance without requirin
 [![Simulation](https://img.shields.io/badge/YouTube-Simulation-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=Ljn2GMyqb9A&t=1s)
 [![Model Lilly Demo](https://img.shields.io/badge/YouTube-Model_Lilly_Demo-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=a5vdY3kb6ZQ)
 
-<br/>
-
-#### ⚖️ [Kisan Nyay (किसान न्याय)](https://github.com/ramrounakmukherjee-blip/Kisan-Nyay)
-> **Tamper-evident crop-loss audit & verifiable credit-proof platform.**
-
-An offline-first evidence collection app enabling farmers facing extreme weather events to produce unalterable digital audit records for insurance and institutional bank loan claims.
-- 📝 **Guided Evidence Collection**: Capture geotagged photographs, voice testimonies, crop damage parameters, and field metrics.
-- 🔐 **Cryptographic Verification**: Computes local SHA-256 file fingerprints to guarantee chain-of-custody and document authenticity.
-- ☁️ **Serverless Integration**: Built with AWS SAM serverless backend with SMS authentication and adjuster review dashboards.
-
-`JavaScript` · `Python` · `AWS SAM` · `Serverless` · `Offline-First` · `Crypto Integrity`
-
 ---
 
 ### 🛰️ Spatial Intelligence & Autonomous Agents
