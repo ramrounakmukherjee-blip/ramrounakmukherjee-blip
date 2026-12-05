@@ -189,7 +189,7 @@ A comprehensive, interactive booking platform capturing the mechanics and operat
       <sub>An AI decision engine that weighs your priorities, models downside risk and projects regret into one clear verdict.</sub>
     </td>
     <td align="center" width="46%" valign="middle">
-      <h3>🐟 My Git Koi</h3>
+      <h3>🐟 My Git Koi 🐟</h3>
       <sub>Languages color it, contributions grow it, streaks mark it.</sub>
       <br/><br/>
       <a href="https://github.com/yalongwastaken/git-koi">
