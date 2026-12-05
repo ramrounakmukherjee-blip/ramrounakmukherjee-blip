@@ -194,6 +194,20 @@ An interactive query platform translating natural-language questions into multi-
 
 ---
 
+## 🎏 The Koi
+
+<p align="center">
+  <sub>Languages color it, contributions grow it, streaks mark it.</sub>
+</p>
+
+<div align="center">
+  <a href="https://github.com/yalongwastaken/git-koi">
+    <img src="koi/koi.gif" width="320" alt="My koi, redrawn every night from the day's GitHub activity" />
+  </a>
+</div>
+
+---
+
 ## 🛠️ Tech Stack
 
 <div align="center">
