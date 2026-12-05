@@ -164,19 +164,6 @@ An interactive query platform translating natural-language questions into multi-
 
 `Python` · `LangGraph` · `FastAPI` · `PyTorch` · `GDAL` · `React`
 
-<br/>
-
-#### 🧠 [Decide For Me](https://github.com/ramrounakmukherjee-blip/Decide-for-me)
-> **You bring the dilemma — the engine brings the verdict.**
-
-An AI decision engine that cuts through cognitive overload and decision paralysis.
-- ⚖️ **Weighted Matrix**: Evaluates candidates against customized, user-defined life priorities and non-negotiables.
-- 📉 **Downside Risk Index**: Models failure severity, recovery difficulty, and choice reversibility.
-- ⏳ **10/10/10 Regret Framework**: Projects emotional and practical regret at 10 minutes, 10 months, and 10 years.
-- ✅ **Execution Blueprint**: Synthesizes one definitive recommendation, a confidence metric, and an immediate step-by-step action plan.
-
-`TypeScript` · `React` · `Firebase` · `AI Logic`
-
 ---
 
 ### 🚆 Systems & Engineering
