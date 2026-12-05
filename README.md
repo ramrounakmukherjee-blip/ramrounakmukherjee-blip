@@ -285,7 +285,10 @@ An interactive query platform translating natural-language questions into multi-
   </picture>
 </a>
 <br/><br/>
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="cards/quote-dark.svg">
+  <img src="cards/quote-light.svg" alt="Daily Dev Quote" />
+</picture>
 
 </div>
 

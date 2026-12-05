@@ -12,6 +12,7 @@ on:
       - scripts/generate_lang_tiles.js
       - scripts/generate_marquee.js
       - scripts/generate_monsoon.js
+      - scripts/generate_quote.js
       - scripts/lib/github.js
       - scripts/lib/icons.js
 
@@ -45,6 +46,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/generate_lang_tiles.js
+      - name: Generate the daily dev quote card
+        run: node scripts/generate_quote.js
       - name: Commit the cards if they changed
         shell: bash
         run: |
