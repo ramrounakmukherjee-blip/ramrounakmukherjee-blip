@@ -182,25 +182,6 @@ A comprehensive, interactive booking platform capturing the mechanics and operat
 
 ---
 
-### 📖 Creative Intelligence & Narrative Studios
-
-#### ✍️ [Light Novel Buddy](https://github.com/ramrounakmukherjee-blip/LightNovelBuddy)
-> **Your story. Your choices. Your world.**
-*Wildcard — Open Innovation Track | AI-Powered Creative Writing Companion*
-
-A focused personal writing studio and narrative intelligence workspace built for light novel authors to maintain deep fictional continuity, manage world-building lore, and refine chapters with AI assistance without surrendering their creative agency.
-- 🗺️ **World-Building Lore Engine**: Categorised knowledge base tracking narrative rules, factions, magic systems, character arcs, and geographical continuity across drafts.
-- 🧠 **Context-Aware Assistance**: Story-scoped writing companions for grammar refinement, dialogue styling, and descriptive richness grounded in story canon.
-- 🛡️ **Author-First Architecture**: Built on the core principle: *AI suggests; the author decides* — empowering imagination rather than taking it over.
-- ⚡ **Full-Stack Workspace**: Integrated distraction-free chapter editor, character profiles, and containerized REST API backend.
-
-`JavaScript` · `Python` · `HTML5` · `CSS3` · `Adaption AI` · `Render`
-
-[![Live App](https://img.shields.io/badge/Live_App-lightnovelbuddy-526B58?style=flat-square&logo=render&logoColor=white)](https://lightnovelbuddyf.onrender.com/)
-[![Detailed Walkthrough](https://img.shields.io/badge/YouTube-Detailed_Walkthrough-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=vfx84i9Vq7c&t=3s)
-
----
-
 ## 🛠️ Tech Stack
 
 <div align="center">
