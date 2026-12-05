@@ -171,6 +171,7 @@ A comprehensive, interactive booking platform capturing the mechanics and operat
 - 🛏️ **Coach Layout Visualizer**: Interactive LHB coach blueprints displaying real-time, date-scoped seat inventory.
 - ⏱️ **Tatkal Queue Simulation**: 10-minute temporary seat-reservation locks and simulated high-concurrency waiting rooms.
 - 🎟️ **Ticketing State Machine**: Waitlist (WL), Reservation Against Cancellation (RAC), and confirmed berth transition logic with digital ERS ticket generation.
+- 🐳 **Containerized Full Stack**: React front end and Express API packaged with Docker for reproducible one-command deployment.
 
 `TypeScript` · `React` · `Express` · `Vite` · `Tailwind CSS` · `Docker`
 
