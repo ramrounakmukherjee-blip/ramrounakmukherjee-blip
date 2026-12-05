@@ -151,21 +151,6 @@ A rugged IoT hardware twin designed for field-edge surveillance without requirin
 
 ---
 
-### 🛰️ Spatial Intelligence & Autonomous Agents
-
-#### 🛰️ [SatQuery AI](https://github.com/ramrounakmukherjee-blip/SATQUERY-AI)
-> **Agentic vision-language assistant for multimodal remote sensing and satellite analytics.**
-
-An interactive query platform translating natural-language questions into multi-step spatial and geospatial analyses.
-- 🗺️ **Task Routing**: Intelligently decomposes complex spatial questions to specialized remote-sensing neural backbones.
-- 🔄 **Temporal Analytics**: Single-scene land-use classification and bi-temporal change detection over multi-spectral satellite runs.
-- 📡 **Optical–SAR Fusion**: Bridges optical and Synthetic Aperture Radar (SAR) imagery for all-weather geospatial visibility.
-- 🤖 **Agentic Graph**: Implements LangGraph workflows with schema-validated tool-calling and traceable analytical reasoning exports.
-
-`Python` · `LangGraph` · `FastAPI` · `PyTorch` · `GDAL` · `React`
-
----
-
 ### 🚆 Systems & Engineering
 
 #### 🚆 [Ticket To Ride](https://github.com/ramrounakmukherjee-blip/Ticket-To-Ride)
@@ -179,6 +164,23 @@ A comprehensive, interactive booking platform capturing the mechanics and operat
 `TypeScript` · `React` · `Express` · `Vite` · `Tailwind CSS` · `Docker`
 
 [![Live App](https://img.shields.io/badge/Live_App-ticket--to--ride-2563EB?style=flat-square&logo=render&logoColor=white)](https://ticket-to-ride-2rav.onrender.com/)
+
+---
+
+## 🚧 On-going Projects
+
+> **Still under production** — not ready to be featured, but moving.
+
+### 🛰️ [SatQuery AI](https://github.com/ramrounakmukherjee-blip/SATQUERY-AI)
+> **Agentic vision-language assistant for multimodal remote sensing and satellite analytics.**
+
+An interactive query platform translating natural-language questions into multi-step spatial and geospatial analyses.
+- 🗺️ **Task Routing**: Intelligently decomposes complex spatial questions to specialized remote-sensing neural backbones.
+- 🔄 **Temporal Analytics**: Single-scene land-use classification and bi-temporal change detection over multi-spectral satellite runs.
+- 📡 **Optical–SAR Fusion**: Bridges optical and Synthetic Aperture Radar (SAR) imagery for all-weather geospatial visibility.
+- 🤖 **Agentic Graph**: Implements LangGraph workflows with schema-validated tool-calling and traceable analytical reasoning exports.
+
+`Python` · `LangGraph` · `FastAPI` · `PyTorch` · `GDAL` · `React`
 
 ---
 
