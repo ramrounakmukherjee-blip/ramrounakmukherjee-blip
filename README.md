@@ -84,7 +84,7 @@ I build full-stack web applications, autonomous AI agents, and edge-first softwa
 
 <table align="center">
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="50%">
       <a href="https://agrishield365.web.app">
         <img src="assets/demos/agrishield365.jpg" width="270" alt="AgriShield 365 language selection screen" />
       </a>
@@ -92,7 +92,7 @@ I build full-stack web applications, autonomous AI agents, and edge-first softwa
       <b>AgriShield 365</b><br/>
       <sub>Crop health, irrigation &amp; risk advisories</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="50%">
       <a href="https://ticket-to-ride-2rav.onrender.com/">
         <img src="assets/demos/ticket-to-ride.jpg" width="270" alt="Ticket To Ride reservation page" />
       </a>
@@ -100,13 +100,23 @@ I build full-stack web applications, autonomous AI agents, and edge-first softwa
       <b>Ticket To Ride</b><br/>
       <sub>Indian Railways booking &amp; seat-map simulation</sub>
     </td>
-    <td align="center" width="33%">
+  </tr>
+  <tr>
+    <td align="center" width="50%">
       <a href="https://lightnovelbuddyf.onrender.com/">
         <img src="assets/demos/lightnovelbuddy.jpg" width="270" alt="Light Novel Buddy sign-in screen" />
       </a>
       <br/><br/>
       <b>Light Novel Buddy</b><br/>
       <sub>AI writing studio for light novel authors</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://open-felling.ai.studio/">
+        <img src="assets/demos/open-feelings.jpg" width="270" alt="Open Feeling home page" />
+      </a>
+      <br/><br/>
+      <b>Open Feeling</b><br/>
+      <sub>A welcoming space to share emotions &amp; keep a private journal</sub>
     </td>
   </tr>
 </table>
