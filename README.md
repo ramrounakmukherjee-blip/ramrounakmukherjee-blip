@@ -86,7 +86,7 @@ I build full-stack web applications, autonomous AI agents, and edge-first softwa
   <tr>
     <td align="center" width="50%">
       <a href="https://agrishield365.web.app">
-        <img src="assets/demos/agrishield365.jpg" width="270" alt="AgriShield 365 language selection screen" />
+        <img src="assets/demos/agrishield365.jpg" width="270" alt="AgriShield 365 home page" />
       </a>
       <br/><br/>
       <b>AgriShield 365</b><br/>
