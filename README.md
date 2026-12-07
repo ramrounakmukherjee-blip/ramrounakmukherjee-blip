@@ -306,7 +306,7 @@ Rootra is my organisation, founded under the guidance of **Startup Ki Pathsala**
 
 ---
 
-## 🌧️ The Monsoon
+## 🌧️ The Git Monsoon
 
 <p align="center">
   <sub>Every drop is a contribution. Every clump of rice is a week of work.</sub>
