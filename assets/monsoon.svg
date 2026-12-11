@@ -1,6 +1,6 @@
 <svg width="900" height="300" viewBox="0 0 900 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleId descId">
   <title id="titleId">Monsoon — a year of commits as rain over a paddy field</title>
-  <desc id="descId">2025-12-11 to 2026-12-10. 896 contributions on 54 active days. Each raindrop is a contribution; each rice clump grows with that week's activity.</desc>
+  <desc id="descId">2025-12-12 to 2026-12-11. 896 contributions on 54 active days. Each raindrop is a contribution; each rice clump grows with that week's activity.</desc>
   <style>
     .drop { animation-name: fall; animation-timing-function: linear; animation-iteration-count: infinite; }
     .ripple { transform-box: fill-box; transform-origin: center; animation: ripple 3.6s ease-out infinite; }
@@ -773,11 +773,11 @@
       <path d="M599.1 298 Q597.3 290.6 596.4 284.6" stroke="#46a87d" stroke-width="1.25" fill="none" opacity="0.67"/>
       <path d="M602.0 298 Q601.8 290.3 601.7 284.0" stroke="#5cc08f" stroke-width="1.25" fill="none" opacity="0.67"/>
       <path d="M605.5 298 Q607.3 290.0 608.2 283.4" stroke="#46a87d" stroke-width="1.25" fill="none" opacity="0.66"/>
-      <path d="M618.2 272 Q617.4 269.0 617.7 267.0" stroke="#2c6f5b" stroke-width="1" fill="none" opacity="0.6"/>
-      <path d="M620.5 272 Q619.7 268.6 620.0 266.3" stroke="#2c6f5b" stroke-width="1" fill="none" opacity="0.6"/>
-      <path d="M615.8 298 Q614.0 290.2 613.0 283.8" stroke="#46a87d" stroke-width="1.25" fill="none" opacity="0.72"/>
-      <path d="M618.7 298 Q618.4 290.7 618.3 284.7" stroke="#5cc08f" stroke-width="1.25" fill="none" opacity="0.73"/>
-      <path d="M621.9 298 Q623.3 289.8 624.0 283.1" stroke="#46a87d" stroke-width="1.25" fill="none" opacity="0.77"/>
+      <path d="M618.2 272 Q617.4 268.0 617.7 265.3" stroke="#2c6f5b" stroke-width="1" fill="none" opacity="0.6"/>
+      <path d="M620.5 272 Q619.7 267.4 620.0 264.3" stroke="#2c6f5b" stroke-width="1" fill="none" opacity="0.6"/>
+      <path d="M615.8 298 Q614.0 287.4 613.0 278.8" stroke="#46a87d" stroke-width="1.25" fill="none" opacity="0.72"/>
+      <path d="M618.7 298 Q618.4 288.0 618.3 279.9" stroke="#5cc08f" stroke-width="1.25" fill="none" opacity="0.73"/>
+      <path d="M621.9 298 Q623.3 286.9 624.0 277.8" stroke="#46a87d" stroke-width="1.25" fill="none" opacity="0.77"/>
       <path d="M634.7 272 Q633.9 258.6 634.2 249.7" stroke="#2c6f5b" stroke-width="1" fill="none" opacity="0.6"/>
       <path d="M637.1 272 Q636.3 257.5 636.6 247.8" stroke="#2c6f5b" stroke-width="1" fill="none" opacity="0.6"/>
       <path d="M633.8 298 Q632.5 264.2 631.9 236.6" stroke="#46a87d" stroke-width="1.25" fill="none" opacity="0.72"/>
@@ -802,14 +802,14 @@
       <ellipse cx="668.2" cy="226.8" rx="1.2" ry="2.8" fill="#c9b45c" opacity="0.61"/>
       <ellipse cx="669.6" cy="227.1" rx="1.2" ry="2.8" fill="#c9b45c" opacity="0.76"/>
       <ellipse cx="671.8" cy="228.6" rx="1.2" ry="2.8" fill="#c9b45c" opacity="0.86"/>
-      <path d="M685.5 272 Q684.7 255.9 685.0 245.2" stroke="#2c6f5b" stroke-width="1" fill="none" opacity="0.6"/>
-      <path d="M688.6 272 Q687.8 260.0 688.1 252.0" stroke="#2c6f5b" stroke-width="1" fill="none" opacity="0.6"/>
-      <path d="M684.4 298 Q683.1 262.5 682.4 233.4" stroke="#46a87d" stroke-width="1.25" fill="none" opacity="0.70"/>
-      <path d="M687.2 298 Q687.3 263.6 687.4 235.5" stroke="#5cc08f" stroke-width="1.25" fill="none" opacity="0.85"/>
-      <path d="M690.3 298 Q692.2 264.6 693.1 237.2" stroke="#46a87d" stroke-width="1.25" fill="none" opacity="0.86"/>
-      <ellipse cx="685.0" cy="234.4" rx="1.2" ry="2.8" fill="#c9b45c" opacity="0.82"/>
-      <ellipse cx="686.5" cy="235.9" rx="1.2" ry="2.8" fill="#c9b45c" opacity="0.64"/>
-      <ellipse cx="688.7" cy="234.5" rx="1.2" ry="2.8" fill="#c9b45c" opacity="0.71"/>
+      <path d="M685.5 272 Q684.7 259.2 685.0 250.7" stroke="#2c6f5b" stroke-width="1" fill="none" opacity="0.6"/>
+      <path d="M688.6 272 Q687.8 262.4 688.1 256.1" stroke="#2c6f5b" stroke-width="1" fill="none" opacity="0.6"/>
+      <path d="M684.4 298 Q683.1 269.7 682.4 246.5" stroke="#46a87d" stroke-width="1.25" fill="none" opacity="0.70"/>
+      <path d="M687.2 298 Q687.3 270.6 687.4 248.2" stroke="#5cc08f" stroke-width="1.25" fill="none" opacity="0.85"/>
+      <path d="M690.3 298 Q692.2 271.4 693.1 249.6" stroke="#46a87d" stroke-width="1.25" fill="none" opacity="0.86"/>
+      <ellipse cx="685.0" cy="247.3" rx="1.2" ry="2.8" fill="#c9b45c" opacity="0.82"/>
+      <ellipse cx="686.5" cy="248.5" rx="1.2" ry="2.8" fill="#c9b45c" opacity="0.64"/>
+      <ellipse cx="688.7" cy="247.4" rx="1.2" ry="2.8" fill="#c9b45c" opacity="0.71"/>
       <path d="M702.6 272 Q701.8 266.6 702.1 262.9" stroke="#2c6f5b" stroke-width="1" fill="none" opacity="0.6"/>
       <path d="M705.9 272 Q705.1 267.7 705.4 264.9" stroke="#2c6f5b" stroke-width="1" fill="none" opacity="0.6"/>
       <path d="M701.5 298 Q700.3 285.8 699.6 275.7" stroke="#46a87d" stroke-width="1.25" fill="none" opacity="0.88"/>
@@ -877,32 +877,29 @@
       <ellipse cx="871.4" cy="226.2" rx="1.2" ry="2.8" fill="#c9b45c" opacity="0.68"/>
       <ellipse cx="873.6" cy="227.3" rx="1.2" ry="2.8" fill="#c9b45c" opacity="0.63"/>
       <ellipse cx="874.8" cy="226.0" rx="1.2" ry="2.8" fill="#c9b45c" opacity="0.78"/>
-      <path d="M888.9 272 Q888.1 258.1 888.4 248.9" stroke="#2c6f5b" stroke-width="1" fill="none" opacity="0.6"/>
-      <path d="M891.4 272 Q890.6 256.6 890.9 246.4" stroke="#2c6f5b" stroke-width="1" fill="none" opacity="0.6"/>
-      <path d="M887.4 298 Q885.9 261.4 885.2 231.4" stroke="#46a87d" stroke-width="1.25" fill="none" opacity="0.65"/>
-      <path d="M889.8 298 Q889.7 263.1 889.7 234.5" stroke="#5cc08f" stroke-width="1.25" fill="none" opacity="0.81"/>
-      <path d="M893.0 298 Q894.6 262.0 895.4 232.5" stroke="#46a87d" stroke-width="1.25" fill="none" opacity="0.63"/>
-      <ellipse cx="888.5" cy="226.5" rx="1.2" ry="2.8" fill="#c9b45c" opacity="0.67"/>
-      <ellipse cx="890.2" cy="225.4" rx="1.2" ry="2.8" fill="#c9b45c" opacity="0.80"/>
-      <ellipse cx="892.6" cy="229.0" rx="1.2" ry="2.8" fill="#c9b45c" opacity="0.75"/>
+      <path d="M888.9 272 Q888.1 269.0 888.4 266.9" stroke="#2c6f5b" stroke-width="1" fill="none" opacity="0.6"/>
+      <path d="M891.4 272 Q890.6 268.6 890.9 266.4" stroke="#2c6f5b" stroke-width="1" fill="none" opacity="0.6"/>
+      <path d="M887.4 298 Q885.9 290.0 885.2 283.4" stroke="#46a87d" stroke-width="1.25" fill="none" opacity="0.65"/>
+      <path d="M889.8 298 Q889.7 290.3 889.7 284.1" stroke="#5cc08f" stroke-width="1.25" fill="none" opacity="0.81"/>
+      <path d="M893.0 298 Q894.6 290.1 895.4 283.6" stroke="#46a87d" stroke-width="1.25" fill="none" opacity="0.63"/>
   </g>
 
   <g>
-      <circle class="firefly" cx="155.0" cy="250.8" r="1.4" fill="#ffd479" opacity="0.35" style="animation-delay:-1.4s;animation-duration:4.6s"/>
-      <circle class="firefly" cx="521.6" cy="275.5" r="1.2" fill="#ffd479" opacity="0.35" style="animation-delay:-0.2s;animation-duration:4.7s"/>
-      <circle class="firefly" cx="422.0" cy="257.1" r="2.1" fill="#ffd479" opacity="0.35" style="animation-delay:-3.1s;animation-duration:6.4s"/>
-      <circle class="firefly" cx="70.7" cy="254.6" r="2.0" fill="#ffd479" opacity="0.35" style="animation-delay:-4.0s;animation-duration:6.4s"/>
-      <circle class="firefly" cx="200.0" cy="257.7" r="1.0" fill="#ffd479" opacity="0.35" style="animation-delay:-4.2s;animation-duration:4.2s"/>
-      <circle class="firefly" cx="134.0" cy="269.3" r="1.2" fill="#ffd479" opacity="0.35" style="animation-delay:-1.3s;animation-duration:5.2s"/>
-      <circle class="firefly" cx="90.0" cy="277.5" r="1.5" fill="#ffd479" opacity="0.35" style="animation-delay:-3.6s;animation-duration:5.5s"/>
-      <circle class="firefly" cx="817.2" cy="253.4" r="1.1" fill="#ffd479" opacity="0.35" style="animation-delay:-1.3s;animation-duration:7.4s"/>
-      <circle class="firefly" cx="219.4" cy="282.8" r="2.0" fill="#ffd479" opacity="0.35" style="animation-delay:-5.1s;animation-duration:7.9s"/>
-      <circle class="firefly" cx="810.4" cy="270.7" r="1.7" fill="#ffd479" opacity="0.35" style="animation-delay:-5.0s;animation-duration:6.7s"/>
-      <circle class="firefly" cx="171.5" cy="268.5" r="2.0" fill="#ffd479" opacity="0.35" style="animation-delay:-5.2s;animation-duration:4.8s"/>
+      <circle class="firefly" cx="825.4" cy="275.9" r="2.1" fill="#ffd479" opacity="0.35" style="animation-delay:-1.5s;animation-duration:6.5s"/>
+      <circle class="firefly" cx="598.7" cy="280.4" r="1.2" fill="#ffd479" opacity="0.35" style="animation-delay:-0.5s;animation-duration:6.0s"/>
+      <circle class="firefly" cx="47.8" cy="259.0" r="1.7" fill="#ffd479" opacity="0.35" style="animation-delay:-0.9s;animation-duration:5.5s"/>
+      <circle class="firefly" cx="565.6" cy="251.6" r="1.6" fill="#ffd479" opacity="0.35" style="animation-delay:-1.1s;animation-duration:4.8s"/>
+      <circle class="firefly" cx="178.1" cy="270.6" r="1.1" fill="#ffd479" opacity="0.35" style="animation-delay:-3.6s;animation-duration:7.6s"/>
+      <circle class="firefly" cx="126.1" cy="276.6" r="1.2" fill="#ffd479" opacity="0.35" style="animation-delay:-3.5s;animation-duration:7.2s"/>
+      <circle class="firefly" cx="192.2" cy="278.3" r="1.1" fill="#ffd479" opacity="0.35" style="animation-delay:-0.3s;animation-duration:4.1s"/>
+      <circle class="firefly" cx="436.3" cy="258.5" r="1.1" fill="#ffd479" opacity="0.35" style="animation-delay:-1.7s;animation-duration:4.8s"/>
+      <circle class="firefly" cx="607.1" cy="273.9" r="2.1" fill="#ffd479" opacity="0.35" style="animation-delay:-2.3s;animation-duration:5.7s"/>
+      <circle class="firefly" cx="101.0" cy="258.4" r="1.3" fill="#ffd479" opacity="0.35" style="animation-delay:-5.1s;animation-duration:4.2s"/>
+      <circle class="firefly" cx="718.1" cy="284.0" r="2.1" fill="#ffd479" opacity="0.35" style="animation-delay:-5.9s;animation-duration:7.2s"/>
   </g>
 
   <text class="tag" x="26" y="38">MONSOON</text>
   <text class="meta" x="26" y="57">896 contributions across 365 days</text>
   <text class="meta" x="26" y="74">54 active days / best streak 19 days</text>
-  <text class="meta" x="26" y="91" opacity="0.65">2025-12-11 to 2026-12-10</text>
+  <text class="meta" x="26" y="91" opacity="0.65">2025-12-12 to 2026-12-11</text>
 </svg>
