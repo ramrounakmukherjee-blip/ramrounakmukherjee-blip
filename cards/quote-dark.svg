@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="92" viewBox="0 0 600 92" fill="none" role="img" aria-labelledby="titleId descId">
   <title id="titleId">Daily Dev Quote</title>
-  <desc id="descId">It is not enough for code to work. — Robert C. Martin</desc>
+  <desc id="descId">Done is better than perfect, as long as it is reliable. — Engineering Principle</desc>
   <style>
     .mark { font: 700 34px Georgia, serif; fill: #fe428e; }
     .quote { font: 500 14.5px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #a9fef7; }
@@ -8,6 +8,6 @@
   </style>
   <rect x="1" y="1" width="598" height="90" rx="8" fill="#141321" stroke="#fe428e" stroke-opacity="0.45" stroke-width="1.5"/>
   <text x="24" y="42" class="mark">“</text>
-  <text x="54" y="34" class="quote">It is not enough for code to work.</text>
-  <text x="572" y="68" text-anchor="end" class="author">— Robert C. Martin</text>
+  <text x="54" y="34" class="quote">Done is better than perfect, as long as it is reliable.</text>
+  <text x="572" y="68" text-anchor="end" class="author">— Engineering Principle</text>
 </svg>
